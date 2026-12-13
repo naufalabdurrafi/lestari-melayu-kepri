@@ -160,15 +160,4 @@ $("formSaran").addEventListener("submit", e => {
 
   const p = $("pesanSaran");
 
-  if (!$("saran").value.trim()) {
-    p.className = "pesan";
-    p.textContent = "Tulis saran kamu dulu sebelum menekan Kirim.";
-    return;
-  }
-
-  p.className = "pesan sukses";
-  p.textContent = "Terima kasih, saran kamu sudah terkirim.";
-
-  $("nama").value = "";
-  $("saran").value = "";
-});
+  if 
