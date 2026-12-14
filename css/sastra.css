@@ -178,6 +178,8 @@
 
 .pantun-makna {
   margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
 }
 
 .pantun-aksi {
@@ -364,4 +366,11 @@
 .pantun-utama.berganti .tag { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   .pantun-utama .pantun-isi, .pantun-utama .tag { transition: none; }
+}
+
+/* Makna pantun ikut pudar saat pantun berganti */
+.pantun-utama .pantun-makna { transition: opacity .15s ease; }
+.pantun-utama.berganti .pantun-makna { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .pantun-utama .pantun-makna { transition: none; }
 }
