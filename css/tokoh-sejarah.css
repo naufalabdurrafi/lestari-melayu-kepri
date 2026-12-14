@@ -9,17 +9,16 @@
   --chip-abu: rgba(87, 143, 202, 0.16);
 }
 
-/* Hero penuh selebar layar (sama seperti halaman Kuliner), isi dibatasi .wadah-sejarah */
+/* Hero penuh selebar layar (sama seperti halaman Kesenian & Kuliner), isi dibatasi .wadah-sejarah */
 main.tokoh-sejarah {
   max-width: none;
   padding: 0;
 }
 
 .wadah-sejarah {
-  width: 90%;
-  max-width: 1400px;
+  max-width: 1560px;
   margin: 0 auto;
-  padding: 20px 20px 95px;
+  padding: 56px clamp(20px, 6.5vw, 96px) 95px;
 }
 
 /* ---------- HERO ---------- */
@@ -28,9 +27,9 @@ main.tokoh-sejarah {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 200px;
+  min-height: clamp(320px, 30vw, 420px);
   overflow: hidden;
-  background-color: #0b1220;
+  background-color: var(--teks);
 }
 
 .hero-sejarah-foto {
@@ -46,40 +45,46 @@ main.tokoh-sejarah {
   content: "";
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.58);
+  background: linear-gradient(
+    to bottom,
+    rgba(16, 20, 26, 0.74),
+    rgba(16, 20, 26, 0.56) 55%,
+    rgba(16, 20, 26, 0.74)
+  );
 }
 
 .hero-sejarah-isi {
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 690px;
-  padding: 24px 20px 0;
+  max-width: 680px;
+  padding: 40px 24px;
   text-align: center;
 }
 
 .hero-sejarah-isi h1 {
-  margin: 0 0 14px;
-  font-size: 2.6rem;
+  margin: 0 0 10px;
+  font-size: clamp(3rem, 5.2vw, 4.6rem);
   font-weight: 600;
   line-height: 1.2;
   color: var(--kuning);
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
 }
 
 .hero-sejarah-subjudul {
-  margin: 0;
-  font-size: 0.8rem;
-  font-weight: 700;
-  line-height: 1.1;
+  margin: 0 auto;
+  max-width: 600px;
+  font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.55;
   color: var(--kuning);
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
 }
 
 /* ---------- JUDUL SECTION ---------- */
 .judul-section {
-  margin: 0 0 15px;
-  font-size: 2.2rem;
+  margin: 0 0 10px;
+  font-size: clamp(2.1rem, 3.2vw, 2.9rem);
   font-weight: 600;
   line-height: 1.2;
   color: var(--biru);
@@ -88,10 +93,10 @@ main.tokoh-sejarah {
 .judul-section::before {
   content: "";
   display: block;
-  width: 52px;
-  height: 6px;
-  margin-bottom: 20px;
-  background-color: var(--kuning-terang);
+  width: 56px;
+  height: 5px;
+  margin-bottom: 10px;
+  background-color: var(--kuning);
   border-radius: 3px;
 }
 
@@ -101,11 +106,11 @@ main.tokoh-sejarah {
 }
 
 .lini-masa {
-  margin-top: 40px;
+  margin-top: 0;
 }
 
 .tokoh {
-  margin-top: 40px;
+  margin-top: 48px;
 }
 
 /* ---------- LINI MASA ---------- */
@@ -261,26 +266,26 @@ main.tokoh-sejarah {
 /* ---------- LAYAR LEBAR ---------- */
 @media (min-width: 800px) {
   .hero-sejarah {
-    min-height: 402px;
+    min-height: clamp(320px, 30vw, 420px);
   }
 
   .hero-sejarah-isi {
-    padding-top: 10px;
+    padding: 40px 24px;
   }
 
   .hero-sejarah-isi h1 {
-    margin-bottom: 33px;
-    font-size: 6.5rem;
-    line-height: 1;
+    margin-bottom: 10px;
+    font-size: clamp(3rem, 5.2vw, 4.6rem);
+    line-height: 1.2;
   }
 
   .hero-sejarah-subjudul {
-    font-size: 1.125rem;
-    line-height: 1;
+    font-size: clamp(0.9rem, 1.15vw, 1.05rem);
+    line-height: 1.55;
   }
 
   .lini-masa {
-    margin-top: 72px;
+    margin-top: 0;
   }
 
   .tokoh {
@@ -288,7 +293,7 @@ main.tokoh-sejarah {
   }
 
   .judul-section {
-    font-size: 3.4rem;
+    font-size: clamp(2.1rem, 3.2vw, 2.9rem);
   }
 
   .pengantar {
@@ -411,4 +416,71 @@ main.tokoh-sejarah {
   .isi-tokoh p:last-child {
     font-size: 1.05rem;
   }
+}
+
+@media (max-width: 768px) {
+  .hero-sejarah {
+    min-height: 220px;
+  }
+
+  .hero-sejarah-isi {
+    padding: 28px 20px;
+  }
+
+  .hero-sejarah-isi h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-sejarah-subjudul {
+    font-size: 0.84rem;
+  }
+
+  .wadah-sejarah {
+    padding: 32px 20px 64px;
+  }
+}
+
+/* ---------- Accordion Sejarah & Tokoh ---------- */
+.judul-accordion {
+  cursor: pointer;
+  user-select: none;
+}
+
+.judul-accordion:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kartu-peristiwa .konten-accordion,
+.kartu-tokoh .konten-accordion {
+  display: none;
+}
+
+.kartu-peristiwa.terbuka span.konten-accordion,
+.kartu-tokoh.terbuka span.konten-accordion {
+  display: inline;
+}
+
+.kartu-peristiwa.terbuka p.konten-accordion,
+.kartu-tokoh.terbuka p.konten-accordion {
+  display: block;
+  margin-top: 8px;
+}
+
+.baca-selengkapnya {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 12px;
+  border: 1px solid var(--biru, #2f6db5);
+  border-radius: 999px;
+  background-color: transparent;
+  color: var(--biru, #2f6db5);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.baca-selengkapnya:hover {
+  background-color: var(--biru, #2f6db5);
+  color: #ffffff;
 }
