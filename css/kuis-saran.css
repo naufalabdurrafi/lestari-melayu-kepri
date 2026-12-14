@@ -2,7 +2,7 @@
    Warna, font, header, menu, dan footer memakai yang ada di style.css */
 
 /* main di style.css dibatasi 1000px + padding; hero harus selebar layar,
-   jadi lebar isi diatur lewat .isi-kuis di bawah */
+   jadi lebar isi diatur lewat  */
 .halaman-kuis {
   max-width: none;
   margin: 0;
@@ -115,7 +115,7 @@
 }
 
 .soal {
-  margin-bottom: 28px;
+  margin-bottom: 30px;
 }
 
 .soal p {

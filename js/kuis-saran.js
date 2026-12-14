@@ -99,7 +99,7 @@ $("formSaran")?.addEventListener("submit", e => {
   }
 
   p.className = "pesan sukses";
-  p.textContent = "Terima kasih, saran kamu sudah terkirim.";
+  p.textContent = "Terima kasih, saran kamu sudah terkirim. ";
 
   $("nama").value = "";
   $("saran").value = "";
