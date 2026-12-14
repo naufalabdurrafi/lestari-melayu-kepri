@@ -374,3 +374,27 @@
 @media (prefers-reduced-motion: reduce) {
   .pantun-utama .pantun-makna { transition: none; }
 }
+
+/* Makna di seluler: ukurannya ikut lebar kotak seperti pantun, selalu sedikit lebih kecil dari pantun */
+@supports (container-type: inline-size) {
+  @media (max-width: 799px) {
+    .pantun-makna {
+      font-size: clamp(12px, 3.8cqw, 0.85rem);
+    }
+  }
+}
+
+/* Tag dan tombol di area pantun acak: dikecilkan di seluler, ikut lebar kotak */
+@supports (container-type: inline-size) {
+  @media (max-width: 799px) {
+    .pantun-utama .tag {
+      padding: 3px 12px;
+      font-size: clamp(11px, 3.2cqw, 0.8rem);
+    }
+
+    .pantun-utama .tombol-kuning {
+      padding: 7px 14px;
+      font-size: clamp(12px, 3.4cqw, 0.85rem);
+    }
+  }
+}
