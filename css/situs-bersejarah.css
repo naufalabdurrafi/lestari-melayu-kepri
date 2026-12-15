@@ -144,7 +144,7 @@ button[aria-pressed="true"] {
   padding: 11px 16px 11px 44px;
   border: 1px solid #d5c9a6;
   border-radius: 999px;
-  background-color: #fbf8e8;
+  background-color: var(--krem, #f7f1d0);
   color: var(--teks, #222);
   font-size: 0.92rem;
   box-sizing: border-box;
@@ -153,7 +153,7 @@ button[aria-pressed="true"] {
 .input-cari-tempat:focus {
   outline: 2px solid var(--biru, #2f6db5);
   outline-offset: 1px;
-  background-color: #ffffff;
+  background-color: var(--krem, #f7f1d0);
 }
 
 .baris-filter-info {
@@ -206,7 +206,7 @@ button[aria-pressed="true"] {
   align-items: stretch;
   padding: 0;
   overflow: hidden;
-  background-color: #fbf8e8;
+  background-color: var(--krem, #f7f1d0);
   border: 1px solid #e3d6b2;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(34, 34, 34, 0.05);
