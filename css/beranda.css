@@ -270,11 +270,18 @@ main.beranda {
   display: flex;
 }
 
+.kartu-tokoh {
+  flex-direction: column;
+}
+
 .kartu-tokoh img {
-  flex: 0 0 30%;
-  width: 30%;
+  display: block;
+  flex: none;
+  width: 100%;
   height: auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center 35%;
 }
 
 .kartu-tokoh .isi-kartu,
@@ -528,6 +535,19 @@ main.beranda {
 
   .kartu-tokoh .isi-kartu {
     padding: 24px;
+  }
+
+  .kartu-tokoh {
+    flex-direction: row;
+  }
+
+  .kartu-tokoh img {
+    flex: 0 0 30%;
+    width: 30%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: center;
   }
 
   .kartu-tokoh .nama {
