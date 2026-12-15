@@ -10,7 +10,7 @@ main.kesenian {
 /* ---------- Hero ---------- */
 .hero-kesenian {
   position: relative;
-  min-height: clamp(320px, 30vw, 600px);
+  min-height: clamp(320px, 30vw, 420px);
   display: flex;
   align-items: center;
   justify-content: center;
