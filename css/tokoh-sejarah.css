@@ -209,10 +209,10 @@ main.tokoh-sejarah {
 
 .kartu-tokoh img {
   display: block;
-  width: 65%;
-  aspect-ratio: 6 / 5;
-  object-fit: contain;
-  object-position: top;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .isi-tokoh {
@@ -381,10 +381,10 @@ main.tokoh-sejarah {
     flex: 0 0 300px;
     width: 300px;
     height: auto;
-    align-self: stretch;
+    align-self: flex-start;
     aspect-ratio: auto;
     object-fit: cover;
-    object-position: top;
+    object-position: center top;
   }
 
   .isi-tokoh {
