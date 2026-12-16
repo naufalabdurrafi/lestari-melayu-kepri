@@ -9,7 +9,6 @@
   padding: 0;
 }
 
-/* ---------- Hero (gaya sama dengan Sastra dan Kuliner) ---------- */
 .hero-kuis {
   position: relative;
   min-height: clamp(320px, 30vw, 420px);
@@ -29,7 +28,6 @@
   object-position: center;
 }
 
-/* Overlay sama dengan hero Sastra dan Kuliner */
 .hero-kuis::after {
   content: "";
   position: absolute;
