@@ -1,20 +1,26 @@
 <!DOCTYPE html>
+<!-- Elemen akar dokumen, bahasa Indonesia -->
 <html lang="id">
+<!-- HEAD: informasi halaman, pemanggilan CSS dan JavaScript -->
 <head>
+  <!-- Pengodean karakter, tampilan responsif, dan deskripsi untuk mesin pencari -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jendela informasi interaktif tentang warisan budaya Melayu Kepulauan Riau: sejarah dan tokoh, seni pertunjukan, kuliner, tempat bersejarah, serta bahasa dan pantun.">
   <title>Lestari Melayu Kepri</title>
 
+  <!-- CSS global, CSS Beranda, dan CSS kuliner (untuk pop-up) -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/beranda.css">
   <link rel="stylesheet" href="css/kuliner.css">
+  <!-- defer: skrip dijalankan setelah HTML selesai dibaca -->
   <script src="js/script.js" defer></script>
   <script src="js/kuliner.js" defer></script>
   <!-- <script src="js/beranda.js" defer></script> -->
 </head>
 <body>
 
+  <!-- HEADER: logo, tombol menu (HP), dan navigasi antarhalaman -->
   <header>
     <a class="logo" href="index.html">Lestari Melayu Kepri</a>
     <button id="tombol-menu">Menu</button>
@@ -29,10 +35,13 @@
     </nav>
   </header>
 
+  <!-- MAIN: seluruh isi utama Beranda -->
   <main class="beranda">
       <!-- 1. Hero -->
     <section class="hero">
+      <!-- Foto latar hero; alt dibacakan oleh pembaca layar -->
       <img class="hero-foto" src="assets/images/beranda/gambar-hero-section/welcome-section.png" alt="Para penari perempuan Melayu berpakaian adat dengan mahkota emas, merapatkan kedua tangan memberi hormat">
+      <!-- Teks sambutan di atas foto -->
       <div class="hero-isi">
         <p class="hero-sapaan">Selamat Datang di</p>
         <h1>LESTARI MELAYU KEPRI</h1>
@@ -43,11 +52,13 @@
     <!-- 2. Kutipan dan foto pembuka -->
     <section class="pembuka">
       <div class="wadah">
+        <!-- Garis hiasan dan kutipan pembuka -->
         <div class="garis-kuning"></div>
         <blockquote>
           <p>“Bumi Segantang Lada, tempat di mana biru samudra memeluk gugusan pulau dan syair tradisi tak pernah padam”</p>
         </blockquote>
 
+        <!-- Galeri tiga foto, foto tengah diberi class tersendiri -->
         <div class="galeri-tiga">
           <img src="assets/images/beranda/gambar-hero-section/pantai-hero-section.png" 
           alt="Matahari terbenam di atas pantai berbatu dengan pohon kelapa dan langit jingga yang terpantul di air">
@@ -56,6 +67,7 @@
           <img src="assets/images/beranda/gambar-hero-section/rumah-adat-hero-section.png" alt="Rumah panggung Melayu berwarna biru dengan atap merah muda dan tangga berundak">
         </div>
 
+        <!-- Hiasan berlian dan pengantar Kepulauan Riau -->
         <div class="penanda-berlian" aria-hidden="true"></div>
         <h2 class="judul-tengah">Kepulauan Riau</h2>
         <p class="pengantar-tengah">Negeri seribu pulau dengan hamparan laut biru yang menenangkan dan semilir angin selat. Di balik pesona alam baharinya, tersimpan nuansa budaya Melayu yang kental, santun, dan penuh makna.</p>
@@ -69,6 +81,7 @@
         <h2>Lini Masa Sejarah Kepulauan Riau</h2>
         <p class="pengantar">Empat tonggak penting dalam perjalanan sejarah Melayu di Kepulauan Riau.</p>
 
+        <!-- Daftar berurutan: tiap <li> berisi tahun, titik, dan kotak cerita -->
         <ol class="lini-masa">
           <li>
             <div class="tahun"><strong>1722</strong><span>01</span></div>
@@ -106,12 +119,14 @@
       </div>
     </section>
 
+    <!-- 4. Empat tokoh penting -->
     <section class="bagian">
       <div class="wadah">
         <div class="garis-kuning"></div>
         <h2>Empat Tokoh Penting</h2>
         <p class="pengantar">Mengenal sosok yang mewariskan ilmu, keberanian, dan jati diri Melayu.</p>
 
+        <!-- Tiap <article> adalah satu kartu: foto, nama, peran, deskripsi, tombol -->
         <div class="daftar-tokoh">
           <article class="kartu kartu-tokoh">
             <img src="assets/images/beranda/tokoh-penting-section/Raja-Ali-Haji.jpeg" alt="Potret hitam putih Raja Ali Haji, pria lanjut usia berkacamata dan berpeci hitam">
@@ -156,7 +171,71 @@
       </div>
     </section>
 
+    <!-- 4. Kesenian: tiga kartu seni pertunjukan -->
+    <section id="kesenian" class="bagian">
+      <div class="wadah">
+        <div class="garis-kuning"></div>
+        <h2>Tiga Seni Pertunjukan yang Indah</h2>
+        <p class="pengantar">Warisan gerak dan irama Melayu Kepri yang masih hidup sampai sekarang.</p>
 
+        <div class="daftar-seni">
+          <article class="kartu kartu-seni">
+            <img src="assets/images/beranda/kesenian-section/mak-yong.png" alt="Para pemain Mak Yong berbusana merah dan emas tampil di atas panggung">
+            <div class="isi-kartu">
+              <span class="tag">01</span>
+              <h3 class="nama">Mak Yong</h3>
+              <p class="jenis">Teater Melayu</p>
+              <p><span class="tag">Teater, Tari, Lakon</span></p>
+              <p class="deskripsi-seni">Mak Yong berkembang di lingkungan istana dan kampung-kampung Melayu di Riau-Lingga. Pertunjukannya memadukan tari, nyanyian, dan cerita yang dibawakan dengan penuh ekspresi, sehingga penonton ikut masuk ke dalam cerita.</p>
+              <p class="deskripsi-seni">Iringannya memakai rebab dan gendang, dengan gerakan yang lembut, luwes, dan penuh makna. Mak Yong biasanya dipentaskan saat acara hiburan atau syukuran.</p>
+            </div>
+          </article>
+
+          <article class="kartu kartu-seni">
+            <img src="assets/images/beranda/kesenian-section/zapin.png" alt="Sekelompok penari Zapin berbusana merah dan hijau menari di atas panggung">
+            <div class="isi-kartu">
+              <span class="tag">02</span>
+              <h3 class="nama">Zapin</h3>
+              <p class="jenis">Tari Melayu</p>
+              <p><span class="tag">Tari, Gambus, Pesta</span></p>
+              <p class="deskripsi-seni">Zapin adalah tari Melayu yang dikenal dengan gerak kaki cepat dan lincah. Gerakannya diyakini dipengaruhi budaya Arab yang masuk lewat perdagangan dan penyebaran agama, lalu berpadu dengan budaya lokal.</p>
+              <p class="deskripsi-seni">Iringannya memakai gambus, marwas, dan biola. Penarinya biasanya tampil berpasangan atau berkelompok.</p>
+            </div>
+          </article>
+
+          <article class="kartu kartu-seni">
+            <img src="assets/images/beranda/kesenian-section/kompang.png" alt="Sekelompok pria berpeci hitam memukul kompang dalam sebuah arak-arakan">
+            <div class="isi-kartu">
+              <span class="tag">03</span>
+              <h3 class="nama">Kompang</h3>
+              <p class="jenis">Musik Pukul Melayu</p>
+              <p><span class="tag">Musik, Arak-arakan, Penyambutan</span></p>
+              <p class="deskripsi-seni">Kompang adalah musik pukul khas Melayu yang dimainkan dengan rebana kecil secara berkelompok.</p>
+              <p class="deskripsi-seni">Irama pukulannya rapat dan bersemangat, sering mengiringi arak-arakan pengantin dan penyambutan tamu.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="selengkapnya"><a href="html/kesenian.html">Selengkapnya →</a></p>
+      </div>
+    </section>
+
+    <!-- 5. Kuliner: kartunya dibuat otomatis oleh kuliner.js sesuai data-pilihan -->
+    <section id="kuliner" class="bagian">
+      <div class="wadah">
+        <div class="garis-kuning"></div>
+        <h2>Tiga Rekomendasi Kuliner yang Enak</h2>
+        <p class="pengantar">Cita rasa Melayu Kepri yang wajib dicoba.</p>
+
+        <div
+          id="galeri-kuliner"
+          class="daftar-kuliner"
+          data-jalur-aset=""
+          data-pilihan="otak-otak,mie-tarempa,gonggong"
+          aria-live="polite"
+        ></div>
+      </div>
+    </section>
 
     <!-- 6. Tempat bersejarah -->
     <section id="tempat-bersejarah" class="bagian">
@@ -165,6 +244,7 @@
         <h2>Empat Tempat Bersejarah yang Terkenal</h2>
         <p class="pengantar">Jejak kerajaan Melayu di Kepulauan Riau.</p>
 
+        <!-- Kumpulan kartu tempat bersejarah, masing-masing dengan tag lokasi -->
         <div class="daftar-tempat">
           <article class="kartu kartu-tempat">
             <img src="assets/images/beranda/tempat-bersejarah-section/pulau-penyengat.png" alt="Pemandangan udara Pulau Penyengat dengan menara kuning dan taman berundak">
@@ -213,6 +293,7 @@
         <h2>Bahasa dan Pantun</h2>
         <p class="pengantar">Kata-kata bijak dari tanah Melayu.</p>
 
+        <!-- Kartu berisi pantun, artinya, dan tombol ke halaman Sastra -->
         <div class="kartu-pantun">
           <span class="tag">Pantun</span>
           <p class="isi-pantun">Kalau ke Penyengat, singgahlah dulu,<br>
@@ -231,6 +312,7 @@
         <div class="garis-kuning"></div>
         <h2>Uji Pengetahuanmu</h2>
         <p class="pengantar">Sudah kenal budaya Melayu Kepulauan Riau? Jawab kuis singkat dan lihat skormu.</p>
+        <!-- Tombol menuju halaman kuis -->
         <a class="tombol" href="html/kuis-saran.html">Mulai Kuis</a>
       </div>
     </section>
@@ -239,6 +321,7 @@
   <!-- Pop-Up Modal Detail Kuliner -->
   <div id="modal-kuliner" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-judul" hidden>
     <div id="modal-kartu" class="modal-kartu">
+      <!-- Tombol X untuk menutup pop-up (ikon dibuat dengan SVG) -->
       <button type="button" id="tombol-tutup-modal" class="modal-tutup" aria-label="Tutup detail kuliner">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
           <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none" />
@@ -246,6 +329,7 @@
       </button>
 
       <div class="modal-badan">
+        <!-- Kolom kiri: judul, asal usul, dan dua daftar (diisi oleh kuliner.js) -->
         <div class="modal-kiri">
           <span class="modal-badge">Kuliner Khas Kepri</span>
           <h2 id="modal-judul" class="modal-judul"></h2>
@@ -266,6 +350,7 @@
           </div>
         </div>
 
+        <!-- Kolom kanan: gambar kuliner (src awal hanya gambar kosong) -->
         <div class="modal-kanan">
           <img id="modal-gambar" class="modal-gambar" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
         </div>
@@ -273,6 +358,7 @@
     </div>
   </div>
 
+  <!-- FOOTER: identitas website, menu, hak cipta, dan sumber -->
   <footer>
     <div class="footer-atas">
       <div class="footer-merek">
